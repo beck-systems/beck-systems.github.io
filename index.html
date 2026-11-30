@@ -284,15 +284,15 @@
 
           <article class="card" id="territory">
             <div class="card-media">
-              <img src="assets/img/territory.jpg" width="1600" height="914" alt="Territory Management Console in Salesforce, with geographic rules and assigned owners." loading="lazy">
+              <img src="assets/img/territory.jpg" width="1600" height="929" alt="Territory Management simulator: a Commercial address in Texas would be owned by Dana Reyes, and each earlier rule is shown with the reason it missed." loading="lazy">
             </div>
-            <p class="caption">Lightning admin console from the public project.</p>
+            <p class="caption">Simulator from the public demo. Nothing is saved, and the rotation does not move.</p>
             <p class="kicker">Apex · LWC</p>
             <h3><a href="https://github.com/beck-systems/AccountTerritoryManagement" target="_blank" rel="noopener noreferrer">Account Territory Management<span class="sr-only"> (opens in a new tab)</span></a></h3>
-            <p class="one-liner">Configurable Salesforce territory assignment, with a Lightning admin UI and a full audit log — no deploy required to change a rule.</p>
+            <p class="one-liner">Account ownership routing by segment and geography, with weighted pools, a Lightning console, and an append-only audit log. Changing a rule does not take a deploy.</p>
             <div class="prose">
-              <p>When an Account is inserted or updated, the engine evaluates active geographic territory rules in priority order — business line plus country and state, with blank fields as wildcards — and assigns an owner. Accounts that match no rule fall through to a per-business-line round-robin pool. Every attempt is written to an immutable assignment log. Admins manage rules, rotations, and manual overrides from a Lightning Web Component, and a custom permission lets integration users bypass the trigger.</p>
-              <p>The assignment service is bulk-safe: one SOQL and DML pass, no per-record queries. Test classes cover the controller, service, and end-to-end trigger path. It is a shipped Salesforce DX project.</p>
+              <p>When an Account is inserted, or its segment or address changes, the engine checks active territory rules in priority order: segment, country, state, and postal prefix or range. Location aliases normalize spellings before the comparison. A rule assigns a person or a weighted round-robin pool. Pools can pause a rep or cap how many Accounts they hold, and a segment's default pool catches what no rule matches. Locked Accounts stay put. Contacts and open Opportunities still held by the previous owner can follow. Every attempt is written to an append-only log.</p>
+              <p>The console is where an admin manages rules and pools, simulates an address and sees why each rule matched or missed, previews a realignment before anything moves, and reassigns an Account by hand. Integration users can bypass routing. This sets the Account owner. It is not Enterprise Territory Management, and it can run alongside it.</p>
             </div>
             <p class="card-links">
               <a class="external" href="https://github.com/beck-systems/AccountTerritoryManagement" target="_blank" rel="noopener noreferrer">Repository<span class="sr-only"> for Account Territory Management (opens in a new tab)</span></a>
