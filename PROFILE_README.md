@@ -12,7 +12,7 @@ I work on Salesforce architecture, RevOps / GTM systems, and AI enablement. I ca
 
 - **[/sf-ticket](https://github.com/beck-systems/salesforce-agentic-sdlc)** — A gated, multi-agent Salesforce delivery loop on Claude Code. Intake, investigate, verify, lock a spec by hash, build in a sandbox, QA, promote. Hooks — not prompts — keep agents off production.
 - **[Salesforce Field Audit](https://github.com/beck-systems/salesforce-field-audit-skill)** — A Claude Code skill that measures which custom fields are actually used, and which are safe to deprecate.
-- **[Account Territory Management](https://github.com/beck-systems/AccountTerritoryManagement)** — Rule-based account assignment with a round-robin fallback, a Lightning admin UI, and a full audit log.
+- **[Account Territory Management](https://github.com/beck-systems/AccountTerritoryManagement)** — Account ownership routing by segment and geography, with weighted pools, a console that can simulate and realign, and an append-only audit log.
 - **[GTM Intelligence Agent](https://github.com/beck-systems/gtm-intelligence-agent)** — A Claude API CLI that researches a company and a role, then writes a structured briefing and outreach opener.
 
 ### Certificates
