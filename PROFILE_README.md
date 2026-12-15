@@ -14,6 +14,7 @@ I work on Salesforce architecture, RevOps / GTM systems, and AI enablement. I ca
 - **[Salesforce Field Audit](https://github.com/beck-systems/salesforce-field-audit-skill)** — A Claude Code skill that measures which custom fields are actually used, and which are safe to deprecate.
 - **[Account Territory Management](https://github.com/beck-systems/AccountTerritoryManagement)** — Account ownership routing by segment and geography, with weighted pools, a console that can simulate and realign, and an append-only audit log.
 - **[GTM Intelligence Agent](https://github.com/beck-systems/gtm-intelligence-agent)** — A Claude API CLI that researches a company and a role, then writes a structured briefing and outreach opener.
+- **[Pepper](https://github.com/beck-systems/pepper)** — Local speech-to-text for Mac and iPhone. Whisper runs on the device, and the transcript does not leave it.
 
 ### Certificates
 
